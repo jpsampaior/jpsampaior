@@ -1,6 +1,6 @@
 ## Hi, I'm João Pedro 👋
 
-**Software Engineer @ 7State** · Applied AI & operations automation
+**Software Engineer @ 7State** · Applied AI & operations automation<br>
 Fortaleza, Brazil (UTC−3) · Open to remote opportunities
 
 I build software that makes operational problems disappear: I sit with the business, understand how the work really gets done, propose a solution, then design, ship and iterate on it until people actually adopt it.
