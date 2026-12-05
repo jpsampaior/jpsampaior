@@ -1,35 +1,52 @@
+## Hi, I'm João Pedro 👋
 
-# Olá, eu sou o João Pedro, Desenvolvedor de Software Full-Stack! 🚀
+**Software Engineer @ 7State** · Applied AI & operations automation
+Fortaleza, Brazil (UTC−3) · Open to remote opportunities
 
-Estudante de Ciência da Computação na UNIFOR, com visão global ampliada por um intercâmbio acadêmico na Concordia University (Canadá), onde realizei uma imersão técnica em Inteligência Artificial, Testes de Software e UI/UX Design. Atuo como Desenvolvedor Full Stack, focado em criar soluções que geram impacto real e eficiência operacional.
+I build software that makes operational problems disappear: I sit with the business, understand how the work really gets done, propose a solution, then design, ship and iterate on it until people actually adopt it.
 
-Atualmente, atuo como Estagiário em Desenvolvimento Full Stack na Straloo, onde transformo desafios em soluções completas. Entre minhas principais contribuições, destaco o design e implementação de um sistema VOIP integrado a LLMs (Large Language Models) para transcrição e geração automática de notas clínicas, otimizando significativamente a análise de atendimentos. Além de trabalhar em projetos focados em otimizar rotinas operacionais de saúde, também liderei a criação de um Design System com React e Storybook para padronizar interfaces entre microsserviços e tive participação ativa na manutenção de diversos outros sitemas focados na comunicação entre pacientes e profissionais.
+### 🔭 What I'm working on
 
-Essa busca por eficiência não se restringe ao ambiente corporativo, ela nasce da disciplina que carrego como praticante de karatê, onde unindo a vivência de mais de 15 anos no tatame com a engenharia de software, desenvolvi de ponta a ponta uma plataforma com Next.js, NestJS e Firebase para digitalizar o sistema de avaliações da academia de karatê que frequento. Ao traduzir as necessidades operacionais que presenciei como aluno e instrutor em código, consegui reduzir o tempo de consolidação de exames de 15 minutos para apenas alguns segundos, provando que a tecnologia, quando bem aplicada, é um aliado poderoso na modernização de processos tradicionais, trazendo agilidade sem perder a essência da prática.
+**7State** (business services & compliance, Connecticut, US): engineering of an operational platform built from scratch, digitizing a process run by hand for 8+ years. It covers assessment, quoting, execution and follow-up in one system.
 
-## Tecnologias que utilizo:
-<div style="display: inline_block">
-  <img align="center" alt="TypeScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Next.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg">
-  <img align="center" alt="Tailwind CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg">
-  <img align="center" alt="Nest.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="Storybook" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg">
-  <img align="center" alt="Cypress" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg">
-  <img align="center" alt="Figma" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg">
-  <img align="center" alt="Nest.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="Kotlin" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg">
-  <img align="center" alt="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
-  <img align="center" alt="Quarkus" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quarkus/quarkus-original.svg">
-  <img align="center" alt="Cypress" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg">
-  <img align="center" alt="n8n" height="30" width="40" src="https://cdn.simpleicons.org/n8n/EA4B71">
-</div>
+- Compliance engine that consolidates **8+ government data sources in a single query**, cutting research time per client from **~10 min to seconds**
+- Python data pipelines for entity matching between public records and the CRM, routing low-confidence matches to human review
+- WhatsApp support integrated directly with the **Meta Cloud API** through a GraphQL gateway with centralized auth
+- Design docs, AI-assisted development with Claude Code, CI/CD with automated tests and infrastructure on **AWS**
 
-## Entre em contato comigo:
-<div>
-  <a href="mailto:jpsampaio@edu.unifor.br">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/joao-pedro-sampaio-ribeiro/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a> 
-</div>
+### 🧭 Previously
+
+- **Straloo** (healthtech): LLM applications in production for ticket classification by subject and risk, call transcription and clinical notes. Also built a VoIP architecture with Twilio, a WhatsApp calling channel (+30% patient engagement), scheduling automations with n8n, a Design System with React + Storybook, and Sentry/PostHog observability.
+- **CGK Dojo**: after 15+ years on the karate mat, I built a full-stack platform (Next.js, NestJS, Firebase) that replaced paper and spreadsheets at a 30-year-old dojo. It serves 60+ active users and 160 students. Belt-exam scoring went from ~20 min to seconds. It also has an LLM chatbot (Groq), quizzes, forums and a finance module. This was my top-graded capstone project, *Mestre You*.
+
+### 🛠️ Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="NestJS" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg" alt="Storybook" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" height="40" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" height="40" />
+</p>
+
+Also: LLMs · Claude Code · WhatsApp Cloud API · Twilio · Sentry · PostHog
+
+### 🎓 Education
+
+- B.Sc. Computer Science, **UNIFOR**, 2022–2026
+- Exchange semester in Computer Science, **Concordia University** (Montreal), 2024: AI, software testing & quality, UI design
+
+### 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-pedro-sampaio-ribeiro/)
+[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpsampaio@edu.unifor.br)
